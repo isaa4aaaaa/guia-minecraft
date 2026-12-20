@@ -1,0 +1,7 @@
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
+# Archivos locales del laboratorio de Minecraft
+/pruebas/datos-easyauth/
+/.env
