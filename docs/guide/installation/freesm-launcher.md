@@ -8,6 +8,8 @@ Si entras con Ely.by, pasa al grupo tu nombre de jugador tal como aparece en Fre
 - **Fedora.** Para la prueba de control con una cuenta Microsoft puedes [usar Prism](./prism-launcher). Si quieres probar Freesm Launcher también aquí, descarga el **AppImage Linux** de tu arquitectura (`uname -m`: x86_64 o aarch64). En Propiedades del archivo habilita el permiso de ejecución y ábrelo. [Descargas de Freesm Launcher](https://github.com/FreesmTeam/FreesmLauncher/releases)
 - **Windows.** En las publicaciones del proyecto, descarga el instalador *Setup* que corresponda a tu arquitectura y completa el asistente. [Descargas de Freesm Launcher](https://github.com/FreesmTeam/FreesmLauncher/releases)
 
+Si Windows muestra **«Windows protegió su PC»**, pulsa **Más información**. Comprueba que el nombre del archivo coincide con el instalador oficial que descargaste. Si coincide, pulsa **Ejecutar de todas formas**. Si Defender indica que detectó una amenaza, detén la instalación.
+
 ## 2. Crea la cuenta y vincúlala
 
 1. Abre el [registro oficial de Ely.by](https://account.ely.by/register). Elige tu nombre de jugador, usa un correo al que tengas acceso y completa la confirmación que te pida el sitio. Esta cuenta es independiente de la licencia de Java Edition.
