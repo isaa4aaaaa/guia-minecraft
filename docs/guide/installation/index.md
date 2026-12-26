@@ -1,9 +1,29 @@
 # Métodos de instalación
 
-| Tu situación | Ruta | Qué necesitarás |
-| --- | --- | --- |
-| Tengo Java Edition y quiero empezar a jugar | [Prism Launcher](./prism-launcher) · recomendado | Cuenta Microsoft y archivo `.mrpack` del grupo |
-| Tengo Java Edition y prefiero gestionar los archivos | [Launcher oficial](./official-launcher) | Perfil Fabric, archivos de cliente y ajustes de la misma revisión |
-| Entraré con una cuenta Ely.by | [Freesm Launcher](./freesm-launcher) | Invitación del grupo y cuenta Ely.by |
+| Tu situación                                                                    | Ruta                                             |
+| ------------------------------------------------------------------------------- | ------------------------------------------------ |
+| Tengo minecraft comprado y no quiero pelearme con los archivos                  | [Prism Launcher](./prism-launcher) · recomendado |
+| Tengo minecraft comprado y el launcher instalado y no quiero instalar otra cosa | [Launcher oficial](./official-launcher)          |
+| No tengo minecraft comprado!!!                                                  | [Freesm Launcher](./freesm-launcher)             |
 
-Las guías de cada método sirven para los tres sistemas. Si necesitas ubicar una carpeta o elegir una descarga, consulta las notas para [Windows](./windows), [macOS](./macos) o [Linux](./linux).
+::: warning Para cualquier caso!!!1
+Tienes que tener Java instalado en tu computadora si no no va a correr!!!! En el launcher oficial tienes que instalarlo manualmente pero es sencillo, si ya has jugado antes no necesitas hacerlo. Para los otros dos launchers puedes hacerlo desde el mismo launcher solo sigue esta [guia](#instalar-java)
+:::
+
+## Instalar Java {#instalar-java}
+
+Si el launcher te pide Java, abre **Ajustes → Java** y pulsa **Detectar**. Si todavía no aparece Java **{{@java}}**, entra a **Instalaciones → Descargar**, elige esa versión y vuelve a iniciar el juego. Las capturas son de Prism.
+
+<details>
+<summary>Ver los cuatro pasos para Java</summary>
+
+![Abre Settings en Prism](/screenshots/java1.png)
+
+![Selecciona Java en el menú lateral](/screenshots/java2.png)
+
+![Usa Detect o abre Installations](/screenshots/java3.png)
+
+![Busca Java 21 y pulsa Download si falta](/screenshots/java4.png)
+
+</details>
+

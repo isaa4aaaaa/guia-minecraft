@@ -1,6 +1,6 @@
 # Editar la guía
 
-La portada está en `docs/index.md`. Los pasos están en `docs/guide/installation/` y la conexión en `docs/guide/connecting.md`. El método con ZIP está en `docs/guide/installation/official-launcher.md` y las fotos y discos en `docs/guide/discord.md`. Cambia los nombres de los canales por los que usáis en Discord.
+La portada está en `docs/index.md`. Los pasos están en `docs/guide/installation/` y los extras en `docs/guide/Extras.md`. El método con ZIP está en `docs/guide/installation/official-launcher.md` y las fotos y discos en `docs/guide/discord.md`. Cambia los nombres de los canales por los que usáis en Discord.
 
 ## Capturas que vale la pena tomar
 

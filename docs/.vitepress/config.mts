@@ -4,11 +4,13 @@ import server from '../data/server.json'
 const section = (text: string, link: string) => ({ text, link })
 const guide = '/guide/'
 const install = guide + 'installation/'
+const base = process.env.DOCS_BASE || '/'
 export default defineConfig({
   lang: 'es-MX',
   title: 'Guía del servidor',
   description: 'Instalación del modpack y acceso al servidor privado de Minecraft.',
-  base: process.env.DOCS_BASE || '/',
+  base,
+  head: [['link', { rel: 'icon', type: 'image/png', href: base.replace(/\/$/, '') + '/server-icon.png' }]],
   markdown: {
     config(md) {
       md.core.ruler.before('block', 'server-values', state => {
@@ -19,18 +21,18 @@ export default defineConfig({
     }
   },
   themeConfig: {
-    nav: [section('Guía', guide), section('Mods', '/mods/')],
+    logo: '/server-icon.png',
+    nav: [section('Guía', guide + 'getting-started'), section('Mods', '/mods/')],
     sidebar: [
       { text: 'Guía de juego', items: [
-        section('Bienvenida', guide), section('Primeros pasos', guide + 'getting-started'),
+        section('Primeros pasos', guide + 'getting-started'),
         { ...section('Instalación', install), collapsed: false, items: [
           section('Prism Launcher', install + 'prism-launcher'), section('Launcher oficial', install + 'official-launcher'),
           section('Freesm Launcher', install + 'freesm-launcher'),
-          { text: 'Por sistema', collapsed: true, items: ['Windows', 'macOS', 'Linux'].map(os => section(os, install + os.toLowerCase())) }
         ] },
-        section('Conexión', guide + 'connecting'), section('Chat de voz', guide + 'voice-chat'),
-        section('Imágenes y música', guide + 'discord'), section('Convivencia', guide + 'rules'), section('Resolver problemas', guide + 'troubleshooting'),
-        section('Preguntas frecuentes', guide + 'faq')
+        section('Chat de voz', guide + 'voice-chat'),
+        section('Imágenes y música', guide + 'discord'), section('Extras', guide + 'Extras'),
+        section('Resolver problemas', guide + 'troubleshooting')
       ] }
     ],
     outline: { label: 'En esta página' },

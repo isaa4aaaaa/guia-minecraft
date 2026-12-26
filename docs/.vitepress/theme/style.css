@@ -1,31 +1,44 @@
 :root {
   --vp-font-family-base: Inter, system-ui, sans-serif;
-  --vp-c-brand-1: #405a3c;
-  --vp-c-brand-2: #526d4d;
-  --vp-c-brand-3: #465640;
-  --vp-c-brand-soft: #84957420;
-  --vp-c-bg: #fcfbf6;
-  --vp-c-bg-alt: #f2f2e9;
-  --vp-c-bg-soft: #f1f1e7;
-  --vp-c-text-1: #252d24;
-  --vp-c-text-2: #515b50;
-  --rule: #cfd2c2;
+  --vp-c-brand-1: #46632f;
+  --vp-c-brand-2: #53763a;
+  --vp-c-brand-3: #496b32;
+  --vp-c-brand-soft: #77964d1c;
+  --vp-c-bg: #f7f5ef;
+  --vp-c-bg-alt: #edf0e4;
+  --vp-c-bg-soft: #efede5;
+  --vp-c-text-1: #2f3929;
+  --vp-c-text-2: #53614b;
+  --rule: #d4dcc9;
   --vp-c-divider: var(--rule);
 }
 .dark {
-  --vp-c-bg: #20251f;
-  --vp-c-bg-alt: #1a201a;
-  --vp-c-bg-soft: #2a3229;
-  --vp-c-text-1: #ebe9de;
-  --vp-c-text-2: #bfcbba;
-  --vp-c-brand-1: #b7cba5;
-  --vp-c-brand-2: #9fb68b;
-  --vp-c-brand-3: #576d4b;
-  --rule: #414b3c;
+  --vp-c-bg: #293226;
+  --vp-c-bg-alt: #232c21;
+  --vp-c-bg-soft: #323e2e;
+  --vp-c-text-1: #eff3e8;
+  --vp-c-text-2: #c6d2bd;
+  --vp-c-brand-1: #bbdb95;
+  --vp-c-brand-2: #cde7ac;
+  --vp-c-brand-3: #466638;
+  --rule: #4a5743;
 }
 .vp-doc h1, .dashboard .vp-doc h2, .VPNavBarTitle .title {
   font-family: Iowan Old Style, Georgia, serif;
   font-weight: 500;
+}
+/* Un pequeño corte de terreno sobre el título. */
+.vp-doc h1::before {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 16px;
+  margin-bottom: .75rem;
+  background:
+    linear-gradient(#81975d 4px, #997956 4px) left bottom / 12px 8px,
+    linear-gradient(#91a969 4px, #ab8761 4px) center bottom / 12px 16px,
+    linear-gradient(#879d62 4px, #997956 4px) right bottom / 12px 12px;
+  background-repeat: no-repeat;
 }
 .vp-doc h1 { font-size: clamp(2.4rem, 5vw, 3.5rem); line-height: 1.12; }
 .VPNavBarTitle .title { font-size: 1.23rem; }

@@ -20,7 +20,7 @@ Empieza por el momento en que aparece el error. Si necesitas ayuda, comparte en 
 
 ## El juego se queda sin memoria
 
-Busca `OutOfMemoryError` en el registro. Cierra otras aplicaciones y comprueba el máximo asignado en los ajustes de la instancia. Haz un cambio pequeño y vuelve a probar. Si el error indica que Java no puede reservar memoria al arrancar, reduce el máximo y comprueba la memoria disponible. [Ajustar la memoria en Prism](./installation/prism-launcher#cuanta-memoria-asignar)
+Busca `OutOfMemoryError` en el registro. Cierra otras aplicaciones y comprueba el máximo asignado en los ajustes de la instancia. Haz un cambio pequeño y vuelve a probar. Si el error indica que Java no puede reservar memoria al arrancar, reduce el máximo y comprueba la memoria disponible. [Ajustar la memoria en Prism](./installation/prism-launcher)
 
 ## El juego se cierra de golpe
 
