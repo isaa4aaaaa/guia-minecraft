@@ -103,7 +103,7 @@ Al momento de registrarte a Ely.by usa una constraseña distinta a tus otras cue
 
    </details>
 
-	Para cambiar tu skin puedes seleccionar de las muchas opciones que aparecen (algunas horribles.....) o poner Add skin y subir tu propia skin que puedes descargar de las muchas páginas que hay en internet para obtener skins, como [esta](https://namemc.com/minecraft-skins)
+Para cambiar tu skin puedes seleccionar de las muchas opciones que aparecen (algunas horribles.....) o poner Add skin y subir tu propia skin que puedes descargar de las muchas páginas que hay en internet para obtener skins, como [esta](https://namemc.com/minecraft-skins)
    <details>
    <summary>Si quieres cambiar tu skin en Ely.by</summary>
 
