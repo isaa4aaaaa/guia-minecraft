@@ -5,6 +5,10 @@ Este método es el que tienes que seguir si no tienes comprado minecraft.
 Recomiendo Freesm Launcher porque es de código abierto y en general se encuentran buenas reseñas sobre él en internet. Si quieres usar otro launcher puedes hacerlo bajo tu propio criterio.
 
 Video por si te da flojera: https://youtu.be/91kHlmtAVPs?si=kF4v06vPuNG41Lcq
+
+::: warning Usa una contraseña segura y distinta!!!!
+Al momento de registrarte a Ely.by usa una constraseña distinta a tus otras cuentas y de preferencia segura!!! No podemos confiar al 100% en un servicio dedicado a autenticar cuentas sin pago de minecraft!!! En caso de que siempre uses la misma contraseña o constraseñas similares no lo hagas en este caso y deja de hacer eso es una mala práctica de seguridad digital.......
+:::
 ## 1. Instala el launcher
 
 1. Entra a la [página oficial de freesm launcher](https://freesmlauncher.org/) 

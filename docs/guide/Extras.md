@@ -25,6 +25,10 @@ Con los extras no prometo poder ayudarte a resolver incompatibilidades. Busca el
 3. Descarga el `.zip` de un shader de la lista. Abre el juego y ve a **Opciones → Ajustes de vídeo → Shader Packs → Abrir carpeta**. Copia ahí el ZIP entero.
 4. Regresa al menú, selecciona el shader y pulsa **Aplicar**. Si Complementary se traba, prueba el perfil *Potato* antes de subirle la calidad.
 
+::: tip ¿Minecraft está usando tu GPU? 
+Dentro del mundo, pulsa **F3** y busca **Display** a la derecha. Si aparece **Intel Iris Xe** y tu PC o Laptop tienen otra GPU Minecraft no la está utilizando. Pide ayuda a alguna IA para solucionar esto.
+:::
+
 ### Paquetes de shaders
 
 - ⭐ [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined) — Mi favorito. Cambia la iluminación, las sombras y el agua manteniendo el aspecto de Minecraft.
