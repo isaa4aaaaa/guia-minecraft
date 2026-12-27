@@ -7,7 +7,7 @@ Recomiendo Freesm Launcher porque es de código abierto y en general se encuentr
 Video por si te da flojera: https://youtu.be/91kHlmtAVPs?si=kF4v06vPuNG41Lcq
 
 ::: warning Usa una contraseña segura y distinta!!!!
-Al momento de registrarte a Ely.by usa una constraseña distinta a tus otras cuentas y de preferencia segura!!! No podemos confiar al 100% en un servicio dedicado a autenticar cuentas sin pago de minecraft!!! En caso de que siempre uses la misma contraseña o constraseñas similares no lo hagas en este caso y deja de hacer eso es una mala práctica de seguridad digital.......
+Al momento de registrarte a Ely.by usa una constraseña distinta a tus otras cuentas y de preferencia segura!!! No podemos confiar al 100% en un servicio dedicado a autenticar cuentas sin pago de minecraft!!! En caso de que siempre uses la misma contraseña o constraseñas similares no lo hagas en este caso y deja de hacer eso es una mala practica de seguridad digital.....
 :::
 ## 1. Instala el launcher
 
@@ -103,6 +103,7 @@ Al momento de registrarte a Ely.by usa una constraseña distinta a tus otras cue
 
    </details>
 
+	Para cambiar tu skin puedes seleccionar de las muchas opciones que aparecen (algunas horribles.....) o poner Add skin y subir tu propia skin que puedes descargar de las muchas páginas que hay en internet para obtener skins, como [esta](https://namemc.com/minecraft-skins)
    <details>
    <summary>Si quieres cambiar tu skin en Ely.by</summary>
 
